@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Xiaomi MiLink headset_audio_effect_off_off; com.milink.service 18.2.2.2.2610091932.
+     Original geometry and gradient alpha retained; RGB normalized for theme tint.
+     Graphic rights remain with Xiaomi and their respective rights holders. -->
+<vector xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android" android:height="28dp" android:width="28dp" android:viewportWidth="28" android:viewportHeight="28">
+    <path android:fillColor="#ffFFFFFF" android:pathData="M14.002,15.75C16.447,15.75 18.784,16.2 20.929,17.023C21.27,17.153 21.44,17.219 21.72,17.393C22.445,17.843 23.138,18.851 23.299,19.689C23.361,20.013 23.361,20.29 23.361,20.843C23.361,21.713 23.36,22.149 23.191,22.481C23.042,22.773 22.804,23.011 22.512,23.16C22.18,23.329 21.745,23.329 20.876,23.329H7.13C6.261,23.329 5.826,23.329 5.494,23.16C5.202,23.011 4.963,22.773 4.814,22.481C4.645,22.149 4.645,21.713 4.645,20.843C4.645,20.289 4.645,20.011 4.708,19.687C4.869,18.849 5.561,17.843 6.286,17.393C6.566,17.219 6.737,17.153 7.078,17.022C9.222,16.2 11.558,15.75 14.002,15.75ZM14.005,5.104C16.497,5.104 18.516,7.125 18.516,9.617C18.516,12.109 16.496,14.128 14.005,14.128C11.513,14.128 9.492,12.108 9.492,9.617C9.492,7.125 11.513,5.104 14.005,5.104Z" />
+    <path android:pathData="M5.198,2.478C6.518,2.479 7.588,5.369 7.588,8.934C7.588,12.5 6.518,15.391 5.198,15.391C3.877,15.391 2.806,12.5 2.806,8.934C2.806,5.369 3.877,2.478 5.198,2.478ZM4.76,3.674C3.968,3.674 3.326,6.029 3.325,8.934C3.325,11.84 3.968,14.196 4.76,14.196C5.552,14.196 6.195,11.84 6.195,8.934C6.195,6.029 5.552,3.674 4.76,3.674Z" android:strokeAlpha="0.4" android:fillAlpha="0.4">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="3.421" android:startY="9.174" android:endX="6.29" android:endY="9.174">
+                <item android:color="#00FFFFFF" android:offset="0.085" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M3.518,5.111C4.31,5.111 4.952,6.824 4.952,8.937C4.952,11.05 4.31,12.763 3.518,12.763C2.725,12.763 2.083,11.05 2.083,8.937C2.083,6.824 2.725,5.111 3.518,5.111ZM3.23,6.068C2.755,6.068 2.37,7.353 2.37,8.938C2.37,10.522 2.755,11.807 3.23,11.807C3.706,11.807 4.092,10.523 4.092,8.938C4.092,7.353 3.706,6.068 3.23,6.068Z" android:strokeAlpha="0.4" android:fillAlpha="0.3">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="1.699" android:startY="9.175" android:endX="4.091" android:endY="9.175">
+                <item android:color="#00FFFFFF" android:offset="0.000000e+00" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M22.801,2.478C21.481,2.479 20.411,5.369 20.41,8.934C20.41,12.5 21.481,15.391 22.801,15.391C24.122,15.391 25.193,12.5 25.193,8.934C25.193,5.369 24.122,2.478 22.801,2.478ZM23.239,3.674C24.031,3.674 24.673,6.029 24.673,8.934C24.673,11.84 24.031,14.196 23.239,14.196C22.446,14.196 21.804,11.84 21.804,8.934C21.804,6.029 22.446,3.674 23.239,3.674Z" android:strokeAlpha="0.4" android:fillAlpha="0.4">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="24.578" android:startY="9.174" android:endX="21.709" android:endY="9.174">
+                <item android:color="#00FFFFFF" android:offset="0.085" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M24.482,5.111C23.69,5.111 23.047,6.824 23.047,8.937C23.047,11.05 23.69,12.763 24.482,12.763C25.274,12.763 25.917,11.05 25.917,8.937C25.917,6.824 25.274,5.111 24.482,5.111ZM24.769,6.068C25.244,6.068 25.629,7.353 25.629,8.938C25.629,10.522 25.244,11.807 24.769,11.807C24.294,11.807 23.908,10.523 23.908,8.938C23.908,7.353 24.294,6.068 24.769,6.068Z" android:strokeAlpha="0.4" android:fillAlpha="0.3">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="26.301" android:startY="9.175" android:endX="23.909" android:endY="9.175">
+                <item android:color="#00FFFFFF" android:offset="0.000000e+00" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

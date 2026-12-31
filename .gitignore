@@ -1,0 +1,26 @@
+# Build output and local tooling
+.gradle/
+.kotlin/
+.idea/
+.cxx/
+.externalNativeBuild/
+build/
+release/
+/ui-verification/
+*.apk
+*.aab
+*.iml
+.DS_Store
+
+# Local SDK paths, credentials and signing material
+local.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+.env
+.env.*
+
+# Device diagnostics
+captures/
+*.log

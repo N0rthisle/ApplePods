@@ -1,0 +1,24 @@
+# Startup and primary scrolling paths for ApplePods.
+HSPLio/github/n0rthisle/applepods/ApplePodsApplication**->**(**)**
+HSPLio/github/n0rthisle/applepods/MainActivity**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/theme/**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/navigation/**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/StyledScaffold**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/StyledList**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/StyledToggle**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/StyledSlider**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/BatteryView**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/NoiseControlSettings**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/AdaptiveListeningModeControl**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/IconModeControl**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/SpatialAudioSettings**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/PressAndHoldSettings**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/components/AboutCard**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/screens/AirPodsSettingsScreen**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/screens/AppSettingsScreen**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/screens/AboutScreen**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/screens/RuntimeEnvironmentCard**->**(**)**
+HSPLio/github/n0rthisle/applepods/presentation/viewmodel/**->**(**)**
+PLio/github/n0rthisle/applepods/data/EarbudSettingsSnapshotStore**->**(**)**
+PLio/github/n0rthisle/applepods/data/PacketsKt**->**(**)**
+PLio/github/n0rthisle/applepods/data/Battery**->**(**)**

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Xiaomi MiLink headset_head_tracking_on; com.milink.service 18.2.2.2.2610091932.
+     Original geometry and gradient alpha retained; RGB normalized for theme tint.
+     Graphic rights remain with Xiaomi and their respective rights holders. -->
+<vector xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android" android:height="28dp" android:width="28dp" android:viewportWidth="28" android:viewportHeight="28">
+    <path android:fillColor="#ffFFFFFF" android:pathData="M13.646,13.285C15.645,13.715 17.579,12.264 17.783,9.847C18.009,7.451 16.354,5.356 14.366,4.947C12.389,4.518 10.466,5.904 10.251,8.257C10.047,10.653 11.67,12.866 13.646,13.285Z" />
+    <path android:fillColor="#ffFFFFFF" android:pathData="M20.204,24.001L6.393,21.434C5.633,21.292 5.091,20.615 5.12,19.843L5.147,19.118C5.203,17.606 6.191,16.288 7.627,15.809L8.284,15.59C12.646,14.136 17.456,15.431 20.499,18.879C21.035,19.487 21.331,20.27 21.331,21.08V23.065C21.331,23.661 20.79,24.11 20.204,24.001Z" />
+    <path android:pathData="M6.781,0.914C8.081,1.144 8.633,4.176 8.014,7.687C7.395,11.199 5.839,13.86 4.538,13.631C3.238,13.402 2.685,10.369 3.304,6.857C3.924,3.346 5.48,0.685 6.781,0.914ZM6.142,2.016C5.362,1.879 4.32,4.088 3.816,6.949C3.311,9.81 3.535,12.241 4.315,12.379C5.095,12.517 6.137,10.309 6.641,7.447C7.146,4.586 6.923,2.154 6.142,2.016Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="3.868" android:startY="7.2" android:endX="6.694" android:endY="7.698">
+                <item android:color="#00FFFFFF" android:offset="0.085" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M4.67,3.215C5.45,3.353 5.785,5.151 5.418,7.232C5.051,9.313 4.121,10.889 3.341,10.751C2.561,10.613 2.226,8.815 2.593,6.734C2.96,4.653 3.889,3.078 4.67,3.215ZM4.221,4.108C3.753,4.025 3.15,5.223 2.874,6.784C2.599,8.345 2.756,9.677 3.224,9.76C3.692,9.842 4.295,8.643 4.57,7.083C4.845,5.522 4.689,4.191 4.221,4.108Z" android:fillAlpha="0.75">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="2.173" android:startY="6.902" android:endX="4.529" android:endY="7.317">
+                <item android:color="#00FFFFFF" android:offset="0.000000e+00" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M22.419,3.243C21.098,3.244 20.028,6.135 20.028,9.7C20.028,13.266 21.098,16.156 22.419,16.156C23.74,16.156 24.81,13.266 24.81,9.7C24.81,6.135 23.74,3.243 22.419,3.243ZM22.856,4.44C23.649,4.44 24.291,6.795 24.291,9.7C24.291,12.606 23.649,14.961 22.856,14.961C22.064,14.961 21.422,12.606 21.422,9.7C21.422,6.795 22.064,4.44 22.856,4.44Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="24.196" android:startY="9.939" android:endX="21.327" android:endY="9.939">
+                <item android:color="#00FFFFFF" android:offset="0.085" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M24.1,5.876C23.308,5.876 22.665,7.589 22.665,9.702C22.665,11.815 23.307,13.528 24.1,13.528C24.892,13.528 25.534,11.815 25.534,9.702C25.534,7.589 24.892,5.876 24.1,5.876ZM24.387,6.834C24.862,6.834 25.247,8.118 25.247,9.703C25.247,11.288 24.862,12.572 24.387,12.572C23.912,12.572 23.526,11.288 23.526,9.703C23.526,8.118 23.912,6.834 24.387,6.834Z" android:fillAlpha="0.75">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="25.918" android:startY="9.94" android:endX="23.527" android:endY="9.94">
+                <item android:color="#00FFFFFF" android:offset="0.000000e+00" />
+                <item android:color="#ffFFFFFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
