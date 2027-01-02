@@ -155,7 +155,10 @@ fun sendHearingAidSettings(
             }
             val buffer = ByteBuffer.wrap(currentData).order(ByteOrder.LITTLE_ENDIAN)
 
-            // for some reason
+            // AirPods Pro 3 reports a fresh profile as 02 00 60 00, but
+            // silently discards handle 0x2A writes unless the profile marker
+            // is promoted to 0x02. Byte 2 is the separate write marker.
+            buffer.put(1, 0x02)
             buffer.put(2, 0x64)
 
             // Left EQ
